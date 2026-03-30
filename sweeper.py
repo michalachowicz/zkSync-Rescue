@@ -1,12 +1,3 @@
-"""
-This script was developed as a defensive mechanism to block transaction 
-execution from compromised wallets during the zkSync Era airdrop. 
-
-Unlike standard EVM chains, zkSync gas limit depends on 
-L1 gas costs. Standard transfer is not always 21000 gas. 
-Therefore dedicated threads were needed to constantly update gas limit and gas price.
-"""
-
 from web3 import Web3
 import json
 import time
